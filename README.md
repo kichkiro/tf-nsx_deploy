@@ -1,4 +1,4 @@
-![banner](https://github.com/kichkiro/kichkiro/blob/main/assets/banner_tf-deploy_nsx.png?raw=true)
+![banner](https://github.com/kichkiro/kichkiro/blob/main/assets/banners/banner_tf-deploy_nsx.png?raw=true)
 
 # tf-nsx_deploy
 
