@@ -1,11 +1,18 @@
-![banner](https://github.com/kichkiro/kichkiro/blob/main/assets/banners/banner_tf-deploy_nsx.png?raw=true)
+![banner](https://github.com/kichkiro/kichkiro/blob/main/assets/banners/banner_infra-nsx-deploy.png?raw=true)
 
-# tf-nsx_deploy
+# infra-nsx-deploy
 
 Terraform project for deploying a VMware NSX environment in ordered, independent
 stages.     
 Each directory under `project/` is a Terraform root and is applied only after
 the previous stage has completed successfully.  
+
+## Topology
+
+Example topology deployed by this project, using the default values from 
+[`project/.env.example`](project/.env.example).
+
+![NSX deployment topology](https://github.com/kichkiro/kichkiro/blob/main/assets/locals/infra-nsx-deploy/infra-nsx-deploy_topology.png?raw=true)
 
 ## Requirements
 
